@@ -1,4 +1,4 @@
-from app.domain.entities.offer_status import OfferStatus
+from backend.domain.offers.offer_status import OfferStatus
 
 
 class OfferRules:
